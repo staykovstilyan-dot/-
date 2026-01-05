@@ -1,0 +1,8 @@
+{
+  "name": "CapCut-Clone AI Captions",
+  "description": "A high-fidelity MVP for generating AI-powered subtitles for vertical videos. Uses Gemini API for transcription and prepares data for FFmpeg processing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
